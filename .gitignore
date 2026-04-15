@@ -1,0 +1,5 @@
+/traffic_braess
+/.ipynb_checkpoints
+.DS_Store
+model/__pycache__/
+model/results/
